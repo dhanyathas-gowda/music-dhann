@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTune | Futuristic Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Animated Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="dashboard">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <span>NeoTune</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item active">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Search</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Library</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Trending</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-music"></i>
+                        <span>New Releases</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Favorites</span>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="nav-menu" style="margin-top: auto;">
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            
+            <!-- Header -->
+            <header>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search for songs, artists, albums...">
+                </div>
+
+                <div class="user-profile">
+                    <div class="avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100" alt="User">
+                    </div>
+                    <span>Dhanyatha</span>
+                </div>
+            </header>
+
+            <!-- Featured Banner -->
+            <section class="featured-banner">
+                <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=400" alt="Album Art" class="featured-img">
+                <div class="featured-info">
+                    <p>Featured Playlist</p>
+                    <h2>Cyberpunk Anthems 2077</h2>
+                    <p>The ultimate collection of neon-soaked synthwave and electronic beats.</p>
+                    <button class="btn-play">
+                        <i class="fa-solid fa-play"></i>
+                        Play Now
+                    </button>
+                </div>
+            </section>
+
+            <!-- Album Grid -->
+            <section>
+                <h2 class="section-title">Popular Albums</h2>
+                <div class="album-grid">
+                    <!-- Album Card 1 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Electric Dreams</h3>
+                        <p>Neon Void</p>
+                    </div>
+                    <!-- Album Card 2 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Midnight Drive</h3>
+                        <p>The Glitch</p>
+                    </div>
+                    <!-- Album Card 3 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1514525253344-99a42994a470?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Vaporwave City</h3>
+                        <p>Echo Prism</p>
+                    </div>
+                    <!-- Album Card 4 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Deep Bass</h3>
+                        <p>Sub Zero</p>
+                    </div>
+                    <!-- Album Card 5 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Neon nights</h3>
+                        <p>Lazer Eye</p>
+                    </div>
+                    <!-- Album Card 6 -->
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1453090927415-5f45085b65c0?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Starlight</h3>
+                        <p>Nova</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recently Played Section -->
+            <section>
+                <h2 class="section-title">Recently Played</h2>
+                <div class="album-grid">
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1459749411177-042180ce673c?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Synth Horizon</h3>
+                        <p>Digital Nomad</p>
+                    </div>
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1501612722-2992830ad242?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Frequency</h3>
+                        <p>Sonic Wave</p>
+                    </div>
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Static</h3>
+                        <p>Pulse</p>
+                    </div>
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1420182223743-9719f2a0aca2?auto=format&fit=crop&q=80&w=200" alt="Album">
+                        <h3>Ambience</h3>
+                        <p>Silence</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Artists section -->
+            <section>
+                <h2 class="section-title">Artists You’ll Love</h2>
+                <div class="album-grid" style="grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));">
+                    <div class="album-card" style="text-align: center;">
+                        <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&q=80&w=200" alt="Artist" style="border-radius: 50%;">
+                        <h3>Zedd</h3>
+                        <p>Electro House</p>
+                    </div>
+                    <div class="album-card" style="text-align: center;">
+                        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=200" alt="Artist" style="border-radius: 50%;">
+                        <h3>Avicii</h3>
+                        <p>Progressive House</p>
+                    </div>
+                    <div class="album-card" style="text-align: center;">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=200" alt="Artist" style="border-radius: 50%;">
+                        <h3>Marshmello</h3>
+                        <p>Future Bass</p>
+                    </div>
+                    <div class="album-card" style="text-align: center;">
+                        <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?auto=format&fit=crop&q=80&w=200" alt="Artist" style="border-radius: 50%;">
+                        <h3>Skrillex</h3>
+                        <p>Dubstep</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Made For Dhanyatha -->
+            <section style="margin-bottom: 60px;">
+                <h2 class="section-title">Made For Dhanyatha</h2>
+                <div class="album-grid">
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1459749411177-042180ce673c?auto=format&fit=crop&q=80&w=200" alt="Mix">
+                        <h3>Daily Mix 1</h3>
+                        <p>Based on your recent listening</p>
+                    </div>
+                    <div class="album-card">
+                        <img src="https://images.unsplash.com/photo-1514525253344-99a42994a470?auto=format&fit=crop&q=80&w=200" alt="Mix">
+                        <h3>Discover Weekly</h3>
+                        <p>New music tailored for you</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Player Bar -->
+        <footer class="player-bar">
+            <!-- Current Song Info -->
+            <div class="current-song">
+                <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=100" alt="Song" class="song-img">
+                <div class="song-info">
+                    <h4>Neon Genesis</h4>
+                    <p>Cyberpunk Anthems</p>
+                </div>
+                <i class="fa-regular fa-heart" style="margin-left: 10px; cursor: pointer;"></i>
+            </div>
+
+            <!-- Player Controls -->
+            <div class="player-controls">
+                <div class="buttons">
+                    <i class="fa-solid fa-shuffle"></i>
+                    <i class="fa-solid fa-backward-step"></i>
+                    <div class="play-pause">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <i class="fa-solid fa-forward-step"></i>
+                    <i class="fa-solid fa-repeat"></i>
+                </div>
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <span>1:24</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span>4:15</span>
+                </div>
+            </div>
+
+            <!-- Volume and Extra Options -->
+            <div class="volume-controls">
+                <i class="fa-solid fa-microphone-lines"></i>
+                <i class="fa-solid fa-list-ul"></i>
+                <i class="fa-solid fa-computer"></i>
+                <i class="fa-solid fa-volume-high"></i>
+                <div class="vol-bar">
+                    <div class="vol-fill"></div>
+                </div>
+                <i class="fa-solid fa-maximize"></i>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
